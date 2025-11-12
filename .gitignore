@@ -1,3 +1,15 @@
+node_modules
+.next
+.turbo
+.vercel
+.DS_Store
+dist
+coverage
+*.log
+.env
+.env.local
+.env.*.local
+
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
